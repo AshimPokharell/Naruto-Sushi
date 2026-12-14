@@ -1,7 +1,7 @@
 /* =========================================================
-   main.js — loaded on EVERY page
+   main.js is loaded on EVERY page
    - Business hours data (used by other scripts too)
-   - Mobile nav toggle
+   - Mobile navigation toggle
    - Highlights the current page in the nav
    - Open / Closed badge
    - Today's hours, weekly hours table, footer year
@@ -27,7 +27,7 @@ const HAPPY_HOUR_END = 18;
 
 /* ---------- Helper functions ---------- */
 
-// Turns 17 into "5 PM" and 11.5 into "11:30 AM"
+// Turns 18 into "6 PM" and decimal number
 function formatHour(hour) {
   let suffix = "AM";
   if (hour >= 12) {
@@ -48,7 +48,7 @@ function formatHour(hour) {
   return displayHour + ":" + minutes + " " + suffix;
 }
 
-// Current time as a decimal number, e.g. 5:30 PM -> 17.5
+// Current time as a decimal number
 function decimalHour(date) {
   return date.getHours() + date.getMinutes() / 60;
 }
@@ -73,7 +73,7 @@ function hoursText(dayIndex) {
   return formatHour(day.open) + " – " + formatHour(day.close);
 }
 
-/* ---------- Mobile navigation ---------- */
+/* -------- Mobile navigation -------- */
 function setupNav() {
   let toggle = document.querySelector(".nav-toggle");
   let nav = document.querySelector("#site-nav");
@@ -81,7 +81,7 @@ function setupNav() {
   toggle.addEventListener("click", function () {
     nav.classList.toggle("is-open");
 
-    // Swap the icon between ☰ (menu) and ✕ (close)
+    // Swap the icon between ☰ menu and  close
     if (nav.classList.contains("is-open")) {
       toggle.textContent = "✕";
     } else {
