@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Naruto Sushi</title>
+  <meta name="description" content="We offer: drinks, appetizers, salads, nigiri, maki-rolls, special rolls and kitchen entrees.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- For header: available on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NARUTO SUSHI<span lang="ja">鳴門</span></a>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <span class="badge open-badge">Checking hours…</span>
+        <a class="btn btn-reserve" href="reservations.html">Reserve</a>
+        <button class="nav-toggle" type="button" title="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Our menu</p>
+        <h1>Menu</h1>
+        <p id="hh-note" class="badge is-open">Happy hour is on: deal prices are in red</p>
+
+        <div class="menu-controls">
+          <div class="search-box">
+            <label for="menu-search" class="eyebrow">Search the menu</label>
+            <input id="menu-search" type="search" placeholder="Try “salmon” or “vegetarian”">
+          </div>
+
+          <div class="filter-buttons">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="drinks">Drinks</button>
+            <button class="filter-btn" type="button" data-filter="appetizers">Appetizers</button>
+            <button class="filter-btn" type="button" data-filter="salads">Salads</button>
+            <button class="filter-btn" type="button" data-filter="nigiri">Nigiri / Sashimi</button>
+            <button class="filter-btn" type="button" data-filter="rolls">Rolls</button>
+            <button class="filter-btn" type="button" data-filter="special">Special Rolls</button>
+            <button class="filter-btn" type="button" data-filter="entrees">Kitchen Entrees</button>
+          </div>
+        </div>
+
+        <p id="menu-count" class="eyebrow"></p>
+
+        <!-- Items are added by menu.js -->
+        <div id="menu-grid" class="menu-grid">
+         </div>
+      </div>
+    </section>
+  </main>
+
+  <!--  footer for every pages-->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Naruto Sushi</strong><br>
+         Minneapolis, Mn 
+      </div>
+      <div>
+        <a href="tel:+12134235464">(213) 423-5464</a><br>
+        <a href="e-mail:narutosushimn.com">narutosushimn.com</a>
+      </div>
+      <div>
+        Today: <span class="today-hours"></span><br>
+        &copy; <span id="year"></span> Naruto Sushi. Final project for CA1040, not an actual restaurant.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/happyhour.js"></script>
+</body>
+</html>

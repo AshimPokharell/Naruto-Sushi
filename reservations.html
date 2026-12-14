@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservations | Naruto Sushi</title>
+  <meta name="description" content="Book a table at Naruto Sushi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- For header: available on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NARUTO SUSHI<span lang="ja">鳴門</span></a>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <span class="badge open-badge">Checking hours…</span>
+        <a class="btn btn-reserve" href="reservations.html">Reserve</a>
+        <button class="nav-toggle" type="button" title="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="section">
+      <div class="container reservation-layout">
+        <div>
+          <p class="eyebrow">Reservations</p>
+          <h1>Book a table</h1>
+
+          <form id="reservation-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="res-name">Name</label>
+                <input id="res-name" name="name" type="text" autocomplete="name" class="check-me">
+                <p class="error-msg"></p>
+              </div>
+
+              <div class="field">
+                <label for="res-phone">Phone</label>
+                <input id="res-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567" class="check-me">
+                <p class="error-msg"></p>
+              </div>
+
+              <div class="field full">
+                <label for="res-email">Email</label>
+                <input id="res-email" name="email" type="email" autocomplete="email" class="check-me">
+                <p class="error-msg"></p>
+              </div>
+
+              <div class="field">
+                <label for="res-party">Party size</label>
+                <select id="res-party" name="party" class="check-me">
+                  <option value="">Choose</option>
+                  <option>1</option><option>2</option><option>3</option><option>4</option>
+                  <option>5</option><option>6</option><option>7</option><option>8</option>
+                </select>
+                <p class="error-msg"></p>
+              </div>
+
+              <div class="field">
+                <label for="res-date">Date</label>
+                <input id="res-date" name="date" type="date" class="check-me">
+                <p class="error-msg"></p>
+              </div>
+
+              <div class="field">
+                <label for="res-time">Check-in time</label>
+                <select id="res-time" name="time" class="check-me">
+                  <option value="">Choose a date first</option>
+                </select>
+                <p class="error-msg"></p>
+              </div>
+
+              <div class="field full">
+                <label for="res-notes">Notes (optional)</label>
+                <textarea id="res-notes" name="notes" rows="3" placeholder="Allergies, high chair, birthday…"></textarea>
+              </div>
+            </div>
+
+            <button class="btn" type="submit">Request reservation</button>
+            <div id="res-message" class="message-box"></div>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h2>Good to know</h2>
+          <p>Today we're open <strong class="today-hours"></strong>.</p>
+          <p>We hold tables for 15 minutes during the rush. Parties larger than 8, please call <a href="tel:+12134235464">(213) 423-5464</a>.</p>
+          <p>Last seating is one hour before closing time.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!--  footer for every pages-->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Naruto Sushi</strong><br>
+         Minneapolis, Mn 
+      </div>
+      <div>
+        <a href="tel:+12134235464">(213) 423-5464</a><br>
+        <a href="e-mail:narutosushimn.com">narutosushimn.com</a>
+      </div>
+      <div>
+        Today: <span class="today-hours"></span><br>
+        &copy; <span id="year"></span> Naruto Sushi. Final project for CA1040, not an actual restaurant.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/happyhour.js"></script>
+</body>
+</html>

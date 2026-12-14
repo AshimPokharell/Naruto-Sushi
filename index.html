@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Naruto Sushi</title>
+  <meta name="description" content="Naruto Sushi in Minneapolis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- For header: available on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NARUTO SUSHI<span lang="ja">鳴門</span></a>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <span class="badge open-badge">Checking hours…</span>
+        <a class="btn btn-reserve" href="reservations.html">Reserve</a>
+        <button class="nav-toggle" type="button" title="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- for the main banner -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">A family owned restaurant.</p>
+        <h1>The best,<br>sushi in town.</h1>
+        <p>Chef's selection of nigiri, sashimi and maki rolls. Served with care.</p>
+        <a class="btn" href="menu.html">View the menu</a>
+        <a class="btn btn-outline" href="reservations.html">Book a table</a>
+      </div>
+      <img src="images/SalmonNigiri.jpg" alt="Salmon nigiri" width="1200" height="900">
+    </section>
+
+    <!-- Quick information strip  -->
+    <section class="info-strip">
+      <div>
+        <span class="label">Today's hours</span>
+        <span class="value today-hours">—</span>
+      </div>
+      <div>
+        <span class="label">Right now</span>
+        <span class="badge open-badge">Checking…</span>
+      </div>
+      <div class="reserve-tile">
+        <a href="reservations.html">
+          <span class="label">Call to make a reservation or tap here.</span>
+          <span class="value">Reserve a seat</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Happy hour elements used from happyhour.js) -->
+    <section class="section">
+      <div class="container">
+        <div id="happy-hour" class="happy-hour">
+          <p class="eyebrow">Happy hour</p>
+          <h2>Deals for the day</h2>
+          <p id="happy-hour-status">Loading…</p>
+          <ul id="happy-hour-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why visit us -->
+    <section class="section">
+      <div class="container features">
+        <article class="card">
+          <h3>Fresh variety of fish every day</h3>
+          <p>The delivery arrives each morning and is cut to order behind the sushi bar.</p>
+        </article>
+        <article class="card">
+          <h3>Diet friendy</h3>
+          <p>We provide a wide variety of menu including vegetarian, gluten-free and also provide great care to people with allergies.</p>
+        </article>
+        <article class="card">
+          <h3>You can skip the wait</h3>
+          <p>Book a table online and check in, we will serve you with great hospitability.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!--  footer for every pages-->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Naruto Sushi</strong><br>
+         Minneapolis, Mn 
+      </div>
+      <div>
+        <a href="tel:+12134235464">(213) 423-5464</a><br>
+        <a href="e-mail:narutosushimn.com">narutosushimn.com</a>
+      </div>
+      <div>
+        Today: <span class="today-hours"></span><br>
+        &copy; <span id="year"></span> Naruto Sushi. Final project for CA1040, not an actual restaurant.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/happyhour.js"></script>
+</body>
+</html>

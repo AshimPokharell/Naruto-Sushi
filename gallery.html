@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Naruto Sushi</title>
+  <meta name="description" content="Photos of sushi and dishes at Naruto Sushi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- For header: available on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NARUTO SUSHI<span lang="ja">鳴門</span></a>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <span class="badge open-badge">Checking hours…</span>
+        <a class="btn btn-reserve" href="reservations.html">Reserve</a>
+        <button class="nav-toggle" type="button" title="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+
+  <main id="main">
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Gallery</p>
+        <h1>From our kitchen</h1>
+        <p>Tap any photo to see it larger.</p>
+
+        <!-- CSS Grid: 2 columns on phones/tablets, 4 on desktop with some wide tiles -->
+        <ul class="gallery-grid">
+          <li class="wide"><button type="button"><img src="images/gallery-01.jpg" alt="Chef slicing fresh salmon" loading="lazy"></button></li>
+          <li class=""><button type="button"><img src="images/gallery-02.jpg" alt="Dragon roll topped with avocado" loading="lazy"></button></li>
+          <li class=""><button type="button"><img src="images/gallery-03.jpg" alt="Tuna and salmon nigiri" loading="lazy"></button></li>
+          <li class=""><button type="button"><img src="images/gallery-04.jpg" alt="Bowl of miso soup" loading="lazy"></button></li>
+          <li class="wide"><button type="button"><img src="images/gallery-05.jpg" alt="Rainbow roll on a slate plate" loading="lazy"></button></li>
+          <li class=""><button type="button"><img src="images/gallery-06.jpg" alt="Sashimi platter with garnish" loading="lazy"></button></li>
+          <li class="wide"><button type="button"><img src="images/gallery-07.jpg" alt="Sake flight with three glasses" loading="lazy"></button></li>
+          <li class="wide"><button type="button"><img src="images/gallery-08.jpg" alt="Shrimp tempura with dipping sauce" loading="lazy"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Lightbox overlay: hidden until a photo is clicked (gallery.js) -->
+    <div id="lightbox" class="lightbox">
+      <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="">
+        <div class="lightbox-bar">
+          <button id="lightbox-prev" type="button">← Prev</button>
+          <span id="lightbox-caption"></span>
+          <button id="lightbox-next" type="button">Next →</button>
+          <button id="lightbox-close" type="button">✕</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+   <!--  footer for every pages-->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Naruto Sushi</strong><br>
+         Minneapolis, Mn 
+      </div>
+      <div>
+        <a href="tel:+12134235464">(213) 423-5464</a><br>
+        <a href="e-mail:narutosushimn.com">narutosushimn.com</a>
+      </div>
+      <div>
+        Today: <span class="today-hours"></span><br>
+        &copy; <span id="year"></span> Naruto Sushi. Final project for CA1040, not an actual restaurant.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/happyhour.js"></script>
+</body>
+</html>
+
