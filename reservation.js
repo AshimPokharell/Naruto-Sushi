@@ -1,16 +1,16 @@
 /* =========================================================
-   reservation.js — Reservations page only
-   - Date can't be in the past
-   - Time options follow that day's business hours
-   - Checks every field and shows an error next to it
+   reservation.js — This is for Reservations page only:
+   - Date can not be in the past.
+   - Time options follow that day's business hours.
+   - Checks every field and shows an error next to it.
    - Shows a confirmation message (front-end only,
-     nothing is sent to a server)
+     nothing is sent to a server).
    ========================================================= */
 
 const MONTH_NAMES = ["January", "February", "March", "April", "May", "June",
   "July", "August", "September", "October", "November", "December"];
 
-// Adds a leading zero: 5 -> "05"
+// to add a leading zero: 5 -> "05"
 function twoDigits(number) {
   if (number < 10) {
     return "0" + number;
@@ -18,19 +18,19 @@ function twoDigits(number) {
   return "" + number;
 }
 
-// Turns a Date into "2026-12-13" (the format date inputs use)
+// Turns into the right format
 function toInputDate(date) {
   return date.getFullYear() + "-" + twoDigits(date.getMonth() + 1) + "-" + twoDigits(date.getDate());
 }
 
-// Turns "2026-12-13" into a Date using local time
+// Turns into date using local time
 function parseInputDate(text) {
   let parts = text.split("-");
   return new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
 }
 
 // Fills the time dropdown every 30 minutes, based on the chosen date.
-// Last seating is 1 hour before closing.
+// also last seating is 1 hour before closing.
 function updateTimeOptions() {
   let dateInput = document.querySelector("#res-date");
   let timeSelect = document.querySelector("#res-time");
@@ -46,7 +46,7 @@ function updateTimeOptions() {
   let isToday = dateInput.value === toInputDate(now);
 
   for (let time = hours.open; time <= hours.close - 1; time += 0.5) {
-    // Skip times that already passed today
+    // this skips times that already passed today
     if (isToday && time <= decimalHour(now)) {
       continue;
     }
@@ -61,7 +61,7 @@ function updateTimeOptions() {
   }
 }
 
-// Shows (or clears) the error message under a field
+// This field shows or clears the error message under a field
 function showFieldError(field, message) {
   let wrapper = field.parentElement;  // the .field div
   let errorText = wrapper.querySelector(".error-msg");
