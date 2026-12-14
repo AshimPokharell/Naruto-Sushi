@@ -10,50 +10,50 @@
 // hhPrice: happy hour price (0 means no deal)
 const MENU_ITEMS = [
   // Drinks
-  { name: "Hot green tea", category: "drinks", price: 3, hhPrice: 0, desc: "Free refills.", tags: ["Vegetarian", "Gluten-free"] },
-  { name: "Ramune soda", category: "drinks", price: 4, hhPrice: 0, desc: "Original, melon or strawberry.", tags: ["Vegetarian", "Gluten-free"] },
-  { name: "Draft Sapporo", category: "drinks", price: 7, hhPrice: 5, desc: "16 oz.", tags: ["Vegetarian"] },
+  { name: "Hot Green tea", category: "drinks", price: 3, hhPrice: 0, desc: "Free refills.", tags: ["Vegetarian", "Gluten-free"] },
+  { name: "Ramune soda", category: "drinks", price: 4, hhPrice: 0, desc: "Orange, melon or strawberry.", tags: ["Vegetarian", "Gluten-free"] },
+  { name: "Sapporo Premium", category: "drinks", price: 7, hhPrice: 5, desc: "16 oz.", tags: ["Vegetarian"] },
   { name: "Sake flight", category: "drinks", price: 24, hhPrice: 18, desc: "Three 2 oz pours, chef's pick.", tags: ["Vegetarian", "Gluten-free"] },
 
   // Appetizers
   { name: "Edamame", category: "appetizers", price: 5, hhPrice: 3, desc: "Steamed soybeans, sea salt.", tags: ["Vegetarian", "Gluten-free"] },
-  { name: "Gyoza", category: "appetizers", price: 8, hhPrice: 0, desc: "Pan-fried pork dumplings (6).", tags: ["Contains wheat"] },
-  { name: "Shrimp tempura", category: "appetizers", price: 10, hhPrice: 0, desc: "Four pieces, tentsuyu sauce.", tags: ["Shellfish", "Contains wheat"] },
-  { name: "Agedashi tofu", category: "appetizers", price: 7, hhPrice: 0, desc: "Crispy tofu in dashi broth.", tags: ["Vegetarian"] },
+  { name: "Gyoza", category: "appetizers", price: 8, hhPrice: 0, desc: "Pan-fried pork and veggie dumplings (6).", tags: ["Contains wheat"] },
+  { name: "Shrimp tempura", category: "appetizers", price: 10, hhPrice: 0, desc: "Four pieces, tempura sauce.", tags: ["Shellfish", "Contains wheat"] },
+  { name: "Harumaaki", category: "appetizers", price: 7, hhPrice: 0, desc: "Crispy fried spring rolls.", tags: ["Vegetarian"] },
 
   // Salads
   { name: "Seaweed salad", category: "salads", price: 6, hhPrice: 0, desc: "Sesame dressing.", tags: ["Vegetarian"] },
-  { name: "House salad", category: "salads", price: 5, hhPrice: 0, desc: "Greens, ginger-carrot dressing.", tags: ["Vegetarian", "Gluten-free"] },
-  { name: "Sunomono", category: "salads", price: 7, hhPrice: 0, desc: "Cucumber, rice vinegar, octopus.", tags: ["Gluten-free"] },
+  { name: "House salad", category: "salads", price: 5, hhPrice: 0, desc: "Spring-mix, carrots and ginger dressing.", tags: ["Vegetarian", "Gluten-free"] },
+  { name: "Ika-Sansai", category: "salads", price: 7, hhPrice: 0, desc: "Marinated squid with ponzu sauce and sesame seeds.", tags: ["Gluten-free"] },
 
   // Nigiri / Sashimi
   { name: "Salmon nigiri", category: "nigiri", price: 6, hhPrice: 0, desc: "Two pieces.", tags: ["Gluten-free"] },
-  { name: "Tuna nigiri", category: "nigiri", price: 7, hhPrice: 0, desc: "Two pieces.", tags: ["Gluten-free"] },
-  { name: "Yellowtail sashimi", category: "nigiri", price: 14, hhPrice: 0, desc: "Five slices.", tags: ["Gluten-free"] },
-  { name: "Sashimi platter", category: "nigiri", price: 32, hhPrice: 0, desc: "15 slices, chef's selection.", tags: ["Gluten-free"] },
+  { name: "Maguro nigiri", category: "nigiri", price: 7, hhPrice: 0, desc: "Two pieces.", tags: ["Gluten-free"] },
+  { name: "Hamachi sashimi", category: "nigiri", price: 14, hhPrice: 0, desc: "Five slices.", tags: ["Gluten-free"] },
+  { name: "House Sashimi platter", category: "nigiri", price: 32, hhPrice: 0, desc: "15 pieces, chef's selection.", tags: ["Gluten-free"] },
 
   // Rolls
-  { name: "California roll", category: "rolls", price: 8, hhPrice: 6, desc: "Crab, avocado, cucumber.", tags: ["Shellfish"] },
-  { name: "Spicy tuna roll", category: "rolls", price: 9, hhPrice: 7, desc: "Tuna, spicy mayo, scallion.", tags: ["Contains egg"] },
+  { name: "California roll", category: "rolls", price: 8, hhPrice: 6, desc: "Crabstick, avocado, cucumber.", tags: ["Shellfish"] },
+  { name: "Spicy tuna roll", category: "rolls", price: 9, hhPrice: 7, desc: "Tuna, spicy mayo.", tags: ["Contains egg"] },
   { name: "Avocado roll", category: "rolls", price: 6, hhPrice: 0, desc: "Simple and fresh.", tags: ["Vegetarian", "Gluten-free"] },
-  { name: "Philadelphia roll", category: "rolls", price: 9, hhPrice: 0, desc: "Salmon, cream cheese, cucumber.", tags: ["Contains dairy"] },
+  { name: "Philadelphia roll", category: "rolls", price: 9, hhPrice: 0, desc: "Smoked salmon, cream cheese, avocado.", tags: ["Contains dairy"] },
 
   // Special Rolls
   { name: "Naruto roll", category: "special", price: 16, hhPrice: 0, desc: "Tuna, salmon, avocado wrapped in cucumber, no rice.", tags: ["Gluten-free"] },
-  { name: "Dragon roll", category: "special", price: 17, hhPrice: 0, desc: "Eel, cucumber, topped with avocado.", tags: ["Contains wheat"] },
-  { name: "Rainbow roll", category: "special", price: 16, hhPrice: 0, desc: "California roll topped with five fish.", tags: ["Shellfish"] },
-  { name: "Garden roll", category: "special", price: 13, hhPrice: 0, desc: "Asparagus, sweet potato, avocado, mango.", tags: ["Vegetarian"] },
+  { name: "Dragon roll", category: "special", price: 17, hhPrice: 0, desc: "Eel, cucumber, topped with avocado and eel sauce.", tags: ["Contains wheat"] },
+  { name: "Rainbow roll", category: "special", price: 16, hhPrice: 0, desc: "California roll topped with five different toppings of fish.", tags: ["Shellfish"] },
+  { name: "No9 roll", category: "special", price: 13, hhPrice: 0, desc: "Veggie tempura, avocado, mango.", tags: ["Vegetarian"] },
 
   // Kitchen Entrees
-  { name: "Chicken teriyaki", category: "entrees", price: 18, hhPrice: 0, desc: "With rice and miso soup.", tags: ["Contains wheat"] },
-  { name: "Salmon teriyaki", category: "entrees", price: 22, hhPrice: 0, desc: "With rice and miso soup.", tags: ["Contains wheat"] },
-  { name: "Vegetable udon", category: "entrees", price: 15, hhPrice: 0, desc: "Thick noodles in dashi broth.", tags: ["Vegetarian"] }
+  { name: "Chicken teriyaki", category: "entrees", price: 18, hhPrice: 0, desc: "Served with white rice and miso soup.", tags: ["Contains wheat"] },
+  { name: "NY Strip Hibachi", category: "entrees", price: 22, hhPrice: 0, desc: "Served With fried rice and miso soup.", tags: ["Contains wheat"] },
+  { name: "Vegetable Udon", category: "entrees", price: 15, hhPrice: 0, desc: "Thick cheewy noodles with fresh vegetables.", tags: ["Vegetarian"] }
 ];
 
 let activeCategory = "all";
 let searchTerm = "";
 
-// Picks a CSS class so each kind of tag gets its own color
+// to Pick a CSS class so each kind of tag gets its own color
 function tagClass(tag) {
   if (tag === "Vegetarian") {
     return "tag tag-veg";
@@ -64,7 +64,7 @@ function tagClass(tag) {
   }
 }
 
-// Builds the HTML for one menu card
+// this builds the HTML for one menu card
 function menuItemHTML(item, happyHourLive) {
   let tagsHTML = "";
   for (let i = 0; i < item.tags.length; i++) {
@@ -86,7 +86,7 @@ function menuItemHTML(item, happyHourLive) {
          "</article>";
 }
 
-// Returns true if the item should be shown with the current filters
+// this hlps return true if the item should be shown with the current filters
 function matchesFilters(item) {
   let inCategory = activeCategory === "all" || item.category === activeCategory;
 
