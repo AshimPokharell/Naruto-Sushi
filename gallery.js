@@ -1,9 +1,7 @@
 /* =========================================================
-   gallery.js — Gallery page only
+   gallery.js is Gallery page only
    Click a photo to open it larger in an overlay.
-   Prev / Next buttons or the arrow keys move between
-   photos. Close with the ✕ button, the Escape key, or by
-   clicking the dark background.
+   
    ========================================================= */
 
 function setupGallery() {
