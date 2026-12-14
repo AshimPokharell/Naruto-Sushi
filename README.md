@@ -4,7 +4,8 @@ This a website built for my final project for the course CA 1040. It is a simple
 
 Live site: https://ashimpokharell.github.io/Naruto-Sushi/
 
-Video demo:
+Video demo:https://drive.google.com/file/d/1b39D0OgKtIw3UDsvAi7JEdvUpZGczCHI/view?usp=sharing
+
 
 
 About the Project:
